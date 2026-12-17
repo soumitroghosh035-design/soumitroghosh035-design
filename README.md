@@ -5,9 +5,9 @@ I am a software engineer based in India 🇮🇳, building full stack web apps a
 ### 🔭 What I'm up to
  
 - 🎓 B.Tech in Computer Science & Engineering at BPUT, Rourkela (2024–2027)
-- 🛰️ Working on deep learning for satellite imagery (cloud removal with Pix2Pix GAN)
+- 🛰️ Working on deep learning for satellite imagery 
 - 🌱 Learning and going deeper into ML, deep learning and scalable backend design
-- 💬 Ask me about full stack development, ML, or embedded systems (ESP32, Arduino, Raspberry Pi)
+- 💬 Ask me about full stack development, ML, or embedded systems 
  
 ### 🛠️ Tech Stack
  
