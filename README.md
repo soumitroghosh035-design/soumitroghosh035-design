@@ -29,9 +29,9 @@ I am a software engineer based in India 🇮🇳, building full stack web apps a
 | Project | What it is |
 | --- | --- |
 | **Apex Nexus** | A placement management system for students and recruiters |
-| **Satellite Cloud Removal** | Pix2Pix GAN that removes clouds from satellite imagery (Bharatiya Antariksh Hackathon 2026) |
-| **Smart Farming Assistant** | IoT and ML based assistant for farmers (Smart India Hackathon) |
-| **MEIL OneSource** | ESG and BRSR reporting platform built in a hackathon, where I worked on the frontend |
+| **Satellite Cloud Removal** | Pix2Pix GAN that removes clouds from satellite imagery  |
+| **Smart Farming Assistant** | IoT and ML based assistant for farmers  |
+| **MEIL OneSource** | ESG and BRSR reporting platform built in a hackathon, where I worked on the backend and database |
 | **KINS CAFE** | A website built for a cafe business |
 | **AQI Monitoring and Prediction** | Air quality monitoring and forecasting system |
 | **SafeVision-KD** | PPE detection using RTMDet with knowledge distillation |
